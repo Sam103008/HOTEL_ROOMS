@@ -19,9 +19,7 @@ A web-based hotel room booking system built with vanilla HTML, CSS & JavaScript.
 
 ## Tech Stack
 `HTML` `CSS` `JavaScript`
-```
 
-```
 https://silly-lolly-94091a.netlify.app/
 Hotel reservation system with travel-time optimized room allocation | HTML · CSS · JS
 
